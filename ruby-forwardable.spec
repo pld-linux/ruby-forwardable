@@ -2,7 +2,7 @@
 Summary:	Provides delegation of specified methods to a designated object
 Name:		ruby-forwardable
 Version:	1.3.3
-Release:	1
+Release:	2
 License:	Ruby or BSD-2-Clause
 Group:		Development/Languages
 Source0:	https://rubygems.org/downloads/%{pkgname}-%{version}.gem
@@ -26,7 +26,7 @@ Provides delegation of specified methods to a designated object.
 rm -rf $RPM_BUILD_ROOT
 install -d $RPM_BUILD_ROOT{%{ruby_vendorlibdir},%{ruby_specdir}}
 cp -a lib/* $RPM_BUILD_ROOT%{ruby_vendorlibdir}
-cp -p %{pkgname}.gemspec $RPM_BUILD_ROOT%{ruby_specdir}
+cp -p %{pkgname}-%{version}.gemspec $RPM_BUILD_ROOT%{ruby_specdir}
 
 %clean
 rm -rf $RPM_BUILD_ROOT
@@ -35,4 +35,4 @@ rm -rf $RPM_BUILD_ROOT
 %defattr(644,root,root,755)
 %{ruby_vendorlibdir}/forwardable.rb
 %{ruby_vendorlibdir}/forwardable
-%{ruby_specdir}/%{pkgname}.gemspec
+%{ruby_specdir}/%{pkgname}-%{version}.gemspec
